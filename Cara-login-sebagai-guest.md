@@ -1,0 +1,1 @@
+agar semua bisa bertransaksi maka tidak perlu login yang sulit 
